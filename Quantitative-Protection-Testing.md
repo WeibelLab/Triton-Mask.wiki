@@ -8,7 +8,7 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 [link to data](/Filtration-Testing)<br>
 | Material                    | Percentage of particles filtered from the air |
-+-----------------------------+-----------------------------------------------+
+|-----------------------------|-----------------------------------------------|
 | True HEPA (control)         | 100.00%                                       |
 | Medline Sterilization Wrap  | 96.85%                                        |
 | Halyard Surgical Wrap       | 99.98%                                        |

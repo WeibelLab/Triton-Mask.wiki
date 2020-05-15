@@ -1,4 +1,4 @@
-Fit TestsFit testing is performed by measuring the number of particulates in the ambient air and comparing that number to the number of particles inside the mask while it is worn. This is done by creating a hole in the surface of the mask and sealing tubing to this hole. The tubing returns to the PortaCount for measuring the number of particles inside of the mask while the wearer performs a series of exercises.
+Fit testing is performed by measuring the number of particulates in the ambient air and comparing that number to the number of particles inside the mask while it is worn. This is done by creating a hole in the surface of the mask and sealing tubing to this hole. The tubing returns to the PortaCount for measuring the number of particles inside of the mask while the wearer performs a series of exercises.
 
 Partial fit tests (only tested fit while breathing at rest) were performed on all of our masks in addition to a full fit test (7 exercises) performed on our Velcro-based DIY mask (1 user), and our laser-cut DIY mask (5 users). We also performed a standard-fit test on the laser-cut DIY mask (5 users).
 

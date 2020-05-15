@@ -1,5 +1,5 @@
 ### Navigation
-* [Overview](https://github.com/WeibelLab/Triton-Mask/wiki)
+* [Overview](/WeibelLab/Triton-Mask/wiki/)
 * [Materials and Methods](/WeibelLab/Triton-Mask/wiki/Materials-and-Methods)
     * [Materials](/WeibelLab/Triton-Mask/wiki/Materials)
     * [Methods / Assembly Instructions](/WeibelLab/Triton-Mask/wiki/Assembly-Instructions)

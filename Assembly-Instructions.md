@@ -1,16 +1,16 @@
-**Face Masks Solutions**
+# Face Masks Solutions
 
-**Contributor:  **[Shiv Patel](mailto:shp093@ucsd.edu) (UCSD [Simulation Training Center](https://medschool.ucsd.edu/education/simcenter/Pages/default.aspx) and [Weibel Lab](http://ubicomp.ucsd.edu))
+**Contributor:** [Shiv Patel](mailto:shp093@ucsd.edu) (UCSD [Simulation Training Center](https://medschool.ucsd.edu/education/simcenter/Pages/default.aspx) and [Weibel Lab](http://ubicomp.ucsd.edu))
 
-**Introduction**
+## Introduction
 
 This document outlines possible solutions for face shields shortage during the COVID-19 pandemic. Specifically, the focus is masks and sterilizing masks while maintaining integrity.
 
-**Masks**
+## Masks
 
 DIY face mask options can be a good solution for community clinics, or other places where fully certified N-95 masks are not required. 
 
-**DIY Solution (Not FDA Approved)**
+## DIY Solution (Not FDA Approved)
 
 This technique stems from the recent application [1] of surgical wrap ([Halyard H600 two-ply spun polypropylene](https://products.halyardhealth.com/surgical-solutions/sterilization-solutions/sterilization-wraps/halyard-kimguard-one-step-sterilization-wrap.html)) “that cannot be penetrated by water, bacteria or particles and blocks 99.9% of particulates” by Bruce Spiess, M.D., a professor of anesthesiology in the UF College of Medicine. Dr. Spiess made that calculation based on the manufacturer’s specifications. 
 
@@ -18,19 +18,14 @@ Note that no data has been published regarding this claim except the manufacture
 
  
 
-**Materials:**
-
-
-
+## Materials:
 *   [Halyard H600 two-ply spun polypropylene](https://products.halyardhealth.com/surgical-solutions/sterilization-solutions/sterilization-wraps/halyard-kimguard-one-step-sterilization-wrap.html)
 *   [Aluminum Strip](https://www.mcmaster.com/1632t86)
 *   [Velcro](https://www.amazon.com/Stronghold-Hook-Adhesive-Backing-Fastener/dp/B07G8Q7FCM/ref=sr_1_1_sspa?keywords=velcro&qid=1585473577&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMEs4MjVWMUpBUExFJmVuY3J5cHRlZElkPUEwMTM3OTUyOFExRjVVSUw4UTQzJmVuY3J5cHRlZEFkSWQ9QTA4MzkxOTkzQzdMVzc2WUE3RDNUJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
 *   [Transpore 3M tape](https://www.amazon.com/3M-Transpore-Clear-Plastic-Yards/dp/B010OUP208)(any tape is fine really)
 
-**Method **(Total time: 5 minutes)
-
-
-
+## Method
+> (Total time: 5 minutes)
 1. The mask component can either be laser cut, die cut, or simply cut using scissors. A rectangle roughly the size of a standard piece of paper (here I used 9’’ x 11’’) is cut out of the surgical wrap. 
 2. Two sheets of the polypropylene are used. They need to be attached together in some way (i.e. taped, or sewed)
 3. The aluminum strip is placed in the top middle of one of the 11” edges and an 11” strip of loop velcro is attached to it, covering the aluminum.
@@ -93,8 +88,7 @@ Front and Side views
 </table>
 
 
-**References:**
-
+## References:
 
     [1] More coronavirus DIY: UF upcycles for masks: [https://www.gainesville.com/news/20200326/more-coronavirus-diy-uf-upcycles-for-masks](https://www.gainesville.com/news/20200326/more-coronavirus-diy-uf-upcycles-for-masks)
 

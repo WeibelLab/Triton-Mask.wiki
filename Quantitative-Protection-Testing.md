@@ -4,7 +4,7 @@ The particle count is performed using a continuous-flow Condensation Nucleus Cou
 
 Combining this with a flowrate allows for the calculation of the number of particles per volume. The PortaCount machine is sensitive to particle diameters of 0.02 microns, but cannot distinguish between shapes and structures.
 
-## (1) Filtration Test
+## Filtration Test
 
 [link to data](/Filtration-Testing)<br>
 | Material                    | Percentage of particles filtered from the air |

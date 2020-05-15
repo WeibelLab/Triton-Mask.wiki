@@ -6,7 +6,7 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 ## Summaries
 
-#### Filtration Test [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
+#### Filtration Test - [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
 
 | Material                    | Percentage of particles filtered from the air |
 |-----------------------------|-----------------------------------------------|
@@ -15,12 +15,8 @@ Combining this with a flowrate allows for the calculation of the number of parti
 | Halyard Surgical Wrap       | 99.98%                                        |
 
 
-#### Face Fit test
-
-[link to data](/WeibelLab/Triton-Mask/wiki/Fit-Testing)<br>
+#### Face Fit Test- [link](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
 In a small sample size, the Triton Mask fit individuals better than some N95 masks
 
-#### Comparing DIY masks to N95 and Surgical Mask
-
-[link to data](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)<br>
+#### Comparing DIY masks to N95 and Surgical Mask - [link](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)
 Brief testing indicated that some of our DIY masks were performing better or close to N95 masks.

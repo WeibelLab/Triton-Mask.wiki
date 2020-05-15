@@ -1,23 +1,29 @@
-## Topic
-This repository outlines a possible solution for PPE shortage during the COVID-19 pandemic, specifically focusing on a face mask, or respirator, with a high-grade filtration and fit, comparable to standard N-95 respirators.
+# Triton-Mask
 
-The focus of this repository is on (1) the fabrication of a fabric-based mask based on easily accessible surgical sterilization wrap, and (2) a design a simple assembly mask with minimal access to specialized material and for scaling up using basic prototyping techniques using laser cutting.
+This document outlines the specifications for the Triton-Mask developed at UC San Diego as a possible solution for PPE shortage during the COVID-19 pandemic. The Triton-Mask is an Emergency-Use Mask with a high-grade filtration and fit, comparable to standard N-95 respirators.
+
+### Jump To:
+* [Assembly Instructions](https://github.com/WeibelLab/Triton-Mask/wiki/Assembly-Instructions)
+* [Quantitative Testing](https://github.com/WeibelLab/Triton-Mask/wiki/Quantitative-Protection-Testing)
+
+<img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask.jpeg" height="200"/> <img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask_Model.png" height="200"/> 
+
+* Materials and Methods
+  * Square sterilization wraps + Aluminum Strip + Velcro (add link to WIKI page)
+  * Butterfly-shaped sterilization wraps + Metal Nose Piece + Elastic Bands (add link to WIKI page)
+
+* Product Testing Results
+  * Filtration Test (add link to WIKI page)
+  * Face Fit test (add link to WIKI page)
+  * Glogerm test (add link to WIKI page)
 
 ## Disclaimer
+
 This product is a surgical mask. Materials that contact the body are polypropylene Halyard Sterilization Wrap, polypropylene Medline Sterilization Wrap, and elastic bands. This surgical mask meets Class I or Class II flammability requirements per 16 CFR 1610. Use this surgical mask with appropriate personal protective equipment per your institution’s standards. This product meets fluid resistance testing consistent with standard ASTM F1862 Standard Test Method for Resistance of Medical Face Masks to Penetration by Synthetic Blood.
 
 This device has not been tested or qualified for any of the following uses: to prevent or reduce infection or related uses; for antimicrobial or antiviral protection; for radiation protection. It does not provide particulate filtration. Nor has this device been approved by any local, state, or federal agency, including the FDA. This device has not been disinfected or cleaned. Non-sterile.
 
 The Regents of the University of California makes no claims regarding the safety and efficacy of this product. This product is delivered without warranty of any kind, express or implied, including without limitation any warranty of title, merchantability, or fitness for a particular purpose. Use it at your own risk.
-
-## Background
-As of April 29th 2020, there are now 1 million COVID-19 cases in the United States and more than 50,000 deaths , and these numbers are rising every day. Some of the characteristics of COVID-19 that have led to a pandemic include the relatively long incubation period before the onset of symptoms, infected individuals who are asymptomatic, and the virus’ capability to be highly infectious compared to other coronavirus strains. Among social distancing, refraining from touching one’s face, and either washing hands with soap and water or an alcohol-based hand sanitizer, the CDC has recently also added that Americans wear at minimum a cloth mask when leaving their residence. Although cloth masks provide some form of protection and help prevent the spread of COVID-19, there are numerous data that suggest cloth masks are not sufficient: In fact, one study found 97% penetrability amongst cloth masks.
-
-The alternative would be medical masks such as surgical masks or N95 respirators both of which are scarce resources during the pandemic and should be reserved for frontline clinicians and healthcare workers who come into contact with COVID-19patients. It is important to maintain sufficient medical-grade masks for healthcare providers to protect them, their families, and their non-COVID 19 patients. However, despite recommendations from the CDC to reserve medical-grade masks for healthcare providers, many people in the general population continue to purchase medical-grade masks for their own protection, refusing to donate them to healthcare providers. In fact, the situation has gotten so bad that there are counties such as Los Angeles County that have told their healthcare workers to reuse their mask, which if done incorrectly does more harm than good.
-
-Protection of frontline healthcare workers is not just crucial for their own personal safety, but also to prevent a collapse of the healthcare system via sick healthcare workers who have contracted COVID-19 and are no longer able to work. The CDC was hesitant to give guidelines regarding the public use of masks in order to prevent resource depletion for healthcare workers, but now that they have outlined that wearing at minimum a cloth mask is recommended this puts the resources at risk [16]. During the pandemic, it is still vital for people to go grocery shopping and non-healthcare essential workers are still leaving their houses. Given that people are still leaving their homes for survival reasons such as grocery shopping, it is important that an effective mask is developed for public use that can take the pressure off the resources that are approved for medical use.
-
-An important goal during the pandemic is to protect both the public and frontline healthcare workers by giving healthcare workers priority for FDA approved medical grade masks. The goal of this project is to create a simple mask design that provides quality N95-like protection for public use and potential medical use to alleviate the scarcity of medical-grade masks.
 
 ## Product Description
 We and others have identified readily available material that filters 99% of particulates according to our tests and manufacturing specifications. We designed a respirator that provides 0.01% particulate penetration during normal breathing which can be deployed for public use, however, in order to enable scaling up future production and distribution more resources are needed.

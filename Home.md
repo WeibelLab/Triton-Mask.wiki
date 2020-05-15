@@ -1,7 +1,7 @@
 ## Topic
 This repository outlines a possible solution for PPE shortage during the COVID-19 pandemic, specifically focusing on a face mask, or respirator, with a high-grade filtration and fit, comparable to standard N-95 respirators.
 
-The focus of this repository is on (1) the fabrication of a fabric-based mask based on easily accessible surgical sterilization wrap, and (2) two different designs for simple assembly with minimal access to specialized material and for scaling up using basic prototyping techniques using laser cutting.
+The focus of this repository is on (1) the fabrication of a fabric-based mask based on easily accessible surgical sterilization wrap, and (2) a design a simple assembly mask with minimal access to specialized material and for scaling up using basic prototyping techniques using laser cutting.
 
 ## Disclaimer
 This product is a surgical mask. Materials that contact the body are polypropylene Halyard Sterilization Wrap, polypropylene Medline Sterilization Wrap, and elastic bands. This surgical mask meets Class I or Class II flammability requirements per 16 CFR 1610. Use this surgical mask with appropriate personal protective equipment per your institution’s standards. This product meets fluid resistance testing consistent with standard ASTM F1862 Standard Test Method for Resistance of Medical Face Masks to Penetration by Synthetic Blood.

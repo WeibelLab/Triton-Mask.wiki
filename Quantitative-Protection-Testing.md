@@ -12,8 +12,6 @@ Combining this with a flowrate allows for the calculation of the number of parti
 | Medline Sterilization Wrap  | 96.85%                                        |
 | Halyard Surgical Wrap       | 99.98%                                        |
 
-Excellent filtration seen in Halyard and Medline surgical and sterilization wraps - [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
-
-In a small sample size, the Triton Mask fit individuals better than some N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
-
-Brief testing indicated that some of our DIY masks were performing better or close to N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)
+* Excellent filtration seen in Halyard and Medline surgical and sterilization wraps - [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
+* In a small sample size, the Triton Mask fit individuals better than some N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
+* Brief testing indicated that some of our DIY masks were performing better or close to N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)

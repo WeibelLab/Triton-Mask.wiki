@@ -6,9 +6,8 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 ## Summaries
 
-#### Filtration Test
+#### Filtration Test [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
 
-[link to data](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)<br>
 | Material                    | Percentage of particles filtered from the air |
 |-----------------------------|-----------------------------------------------|
 | True HEPA (control)         | 100.00%                                       |

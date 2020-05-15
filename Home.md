@@ -4,14 +4,14 @@ This document outlines the specifications for the Triton-Mask developed at UC Sa
 
 <img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask.jpeg" height="200"/> <img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask_Model.png" height="200"/> 
 
-* Materials and Methods
-  * Square sterilization wraps + Aluminum Strip + Velcro (add link to WIKI page)
-  * Butterfly-shaped sterilization wraps + Metal Nose Piece + Elastic Bands (add link to WIKI page)
+* [Materials and Methods](/WeibelLab/Triton-Mask/wiki/Materials-and-Methods)
+  * [Square sterilization wraps + aluminum sheet](/WeibelLab/Triton-Mask/wiki/Materials)
+  * [Cut sterilization wraps into profile + attach metal nose piece + attach elastic bands](/WeibelLab/Triton-Mask/wiki/Assembly-Instructions)
 
-* Product Testing Results
-  * Filtration Test (add link to WIKI page)
-  * Face Fit test (add link to WIKI page)
-  * Glogerm test (add link to WIKI page)
+* [Quantitative Testing Results](/WeibelLab/Triton-Mask/wiki/Quantitative-Protection-Testing)
+  * [Filtration Test](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
+  * [Face Fit Test](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
+  * [GloGerm Test](/WeibelLab/Triton-Mask/wiki/GlowGerm-Testing)
 
 ## Disclaimer
 

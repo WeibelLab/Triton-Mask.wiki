@@ -6,8 +6,7 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 ## (1) Filtration Test
 
-[link to data](/Filtration-Testing)
-
+[link to data](/Filtration-Testing)<br>
 | Material                    | Percentage of particles filtered from the air |
 +-----------------------------+-----------------------------------------------+
 | True HEPA (control)         | 100.00%                                       |
@@ -17,12 +16,10 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 ## Face Fit test
 
-[link to data](/Fit-Testing)
-
+[link to data](/Fit-Testing)<br>
 In a small sample size, the Triton Mask fit individuals better than some N95 masks
 
 ## Comparing DIY masks to N95 and Surgical Mask
 
-[link to data](/Comparing-to-N95-and-Surgical-Masks)
-
+[link to data](/Comparing-to-N95-and-Surgical-Masks)<br>
 Brief testing indicated that some of our DIY masks were performing better or close to N95 masks.

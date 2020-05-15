@@ -1,4 +1,4 @@
-### Wiki Navigation
+### Navigation
 * [Overview](/WeibelLab/Triton-Mask/wiki/)
 * [Materials and Methods](/WeibelLab/Triton-Mask/wiki/Materials-and-Methods)
     * [Materials](/WeibelLab/Triton-Mask/wiki/Materials)

@@ -12,3 +12,8 @@
 11. CDC. 2020. “Coronavirus Disease 2019 (COVID-19).” Centers for Disease Control and Prevention. April 7, 2020. https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/cloth-face-cover.html
 12. Thebault R., Tran A.B., and Williams V.; “The coronavirus is infecting and killing black Americans at an alarmingly high rate”, Washington Post, April 7, 2020; https://www.washingtonpost.com/nation/2020/04/07/coronavirus-is-infecting-killing-black-americans-an-alarmingly-high-rate-post-analysis-shows
 13. Walmart Inc, Smooth-On Silicone Mold Making, Liquid Rubber OOMOO 30 Easy to Use, https://www.walmart.com/ip/Smooth-On-Silicone-Mold-Making-Liquid-Rubber-OOMOO-30-Easy-to-Use-Trial-Size-2-8-lb/
+
+## Authors and Contributors:
+- Shiv Patel (UCSD Simulation Training Center and Weibel Lab)
+- Tommy Sharkey (UCSD DesignLab and Weibel Lab)
+- Nadir Weibel (UCSD DesignLab and Weibel Lab)

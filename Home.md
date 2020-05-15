@@ -4,7 +4,7 @@ This document outlines the specifications for the Triton-Mask developed at UC Sa
 
 <img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask.jpeg" height="200"/> <img src="https://github.com/WeibelLab/Triton-Mask/blob/master/images/Triton-Mask_Model.png" height="200"/> 
 
-## Jump To:
+### Jump To:
 * [Materials and Methods](/WeibelLab/Triton-Mask/wiki/Materials-and-Methods)
   * [Square sterilization wraps + aluminum sheet](/WeibelLab/Triton-Mask/wiki/Materials)
   * [Cut sterilization wraps into profile + attach metal nose piece + attach elastic bands](/WeibelLab/Triton-Mask/wiki/Assembly-Instructions)

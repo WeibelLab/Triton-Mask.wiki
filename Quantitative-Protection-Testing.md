@@ -6,17 +6,14 @@ Combining this with a flowrate allows for the calculation of the number of parti
 
 ## Summaries
 
-#### Filtration Test - [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
-
 | Material                    | Percentage of particles filtered from the air |
 |-----------------------------|-----------------------------------------------|
 | True HEPA (control)         | 100.00%                                       |
 | Medline Sterilization Wrap  | 96.85%                                        |
 | Halyard Surgical Wrap       | 99.98%                                        |
 
+Excellent filtration seen in Halyard and Medline surgical and sterilization wraps - [link](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)
 
-#### Face Fit Test- [link](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
-In a small sample size, the Triton Mask fit individuals better than some N95 masks
+In a small sample size, the Triton Mask fit individuals better than some N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Fit-Testing)
 
-#### Comparing DIY masks to N95 and Surgical Mask - [link](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)
-Brief testing indicated that some of our DIY masks were performing better or close to N95 masks.
+Brief testing indicated that some of our DIY masks were performing better or close to N95 masks - [link](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)

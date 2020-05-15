@@ -1,29 +1,44 @@
-# Weibel Lab Respirator Instructions
+<p>
+<strong>Weibel Lab Respirator Instructions</strong>
+</p>
+<p>
+<em>Contributor: Tommy Sharkey (UCSD <a href="http://designlab.ucsd.edu">DesignLab</a> and <a href="http://ubicomp.ucsd.edu">Weibel Lab</a>),  <span style="text-decoration:underline;">Shiv Patel</span> (UCSD <a href="https://medschool.ucsd.edu/education/simcenter/Pages/default.aspx">Simulation Training Center</a> and <a href="http://ubicomp.ucsd.edu">Weibel Lab</a>), and Nadir Weibel (UCSD <a href="http://designlab.ucsd.edu">DesignLab</a> and <a href="http://ubicomp.ucsd.edu">Weibel Lab</a>)</em>
+</p>
+<p>
+<strong>Materials(linked items are just suggestions)</strong>
+</p>
+<ol>
 
-_Contributor: Tommy Sharkey (UCSD [DesignLab](http://designlab.ucsd.edu) and [Weibel Lab](http://ubicomp.ucsd.edu)),  <span style="text-decoration:underline;">Shiv Patel</span> (UCSD [Simulation Training Center](https://medschool.ucsd.edu/education/simcenter/Pages/default.aspx) and [Weibel Lab](http://ubicomp.ucsd.edu)), and Nadir Weibel (UCSD [DesignLab](http://designlab.ucsd.edu) and [Weibel Lab](http://ubicomp.ucsd.edu))_
+<li>Halyard or Medline Sterilization Wrap
 
-## Materials(linked items are just suggestions)
+<li>22 gauge Aluminum Sheet Metal
 
+<li><a href="https://www.amazon.com/Adhesive-Transfer-Double-Sided-Weupe/dp/B07BK8PHZK/ref=sr_1_6?dchild=1&keywords=double+sided+adhesive+sheet&qid=1586755706&sr=8-6">3M Double Sided Adhesive</a>
 
+<li>3/16” Elastic band
 
-1. Halyard or Medline Sterilization Wrap
-2. 22 gauge Aluminum Sheet Metal
-3. [3M Double Sided Adhesive](https://www.amazon.com/Adhesive-Transfer-Double-Sided-Weupe/dp/B07BK8PHZK/ref=sr_1_6?dchild=1&keywords=double+sided+adhesive+sheet&qid=1586755706&sr=8-6)
-4. 3/16” Elastic band
-5. [Impulse Heat Sealer](https://www.amazon.com/PrimeTrendz-Impulse-Heat-Sealer-Cellophane/dp/B07CRH2GD9)
+<li><a href="https://www.amazon.com/PrimeTrendz-Impulse-Heat-Sealer-Cellophane/dp/B07CRH2GD9">Impulse Heat Sealer</a>
+</li>
+</ol>
+<p>
+<strong>Step By Step</strong>
+</p>
+<ol>
 
-## Step By Step
+<li>Laser Cut the mask using the .dxf
 
+<li>Fold the mask along the “V” cut and heat seal the two straight edges formed by folding along the “V.” You might need to play around with the setting to get the right heat settings. Start with lower settings and increase until a good seal is made.
 
+<li>Cut out .25” x 3.5” rectangular Aluminum strips and 3M Double Sided Adhesive strips
 
-1. Laser Cut the mask using the .dxf
-2. Fold the mask along the “V” cut and heat seal the two straight edges formed by folding along the “V.” You might need to play around with the setting to get the right heat settings. Start with lower settings and increase until a good seal is made.
-3. Cut out .25” x 3.5” rectangular Aluminum strips and 3M Double Sided Adhesive strips
-4. Using the adhesive strips, attach the metal nosepiece to the top center of the mask
-5. Cut out elastic bands of appropriate length and tie them into the loops. The mask is ready to wear.
+<li>Using the adhesive strips, attach the metal nosepiece to the top center of the mask
 
+<li>Cut out elastic bands of appropriate length and tie them into the loops. The mask is ready to wear.
+</li>
+</ol>
+<p>
                                                    							                                                                
-
+</p>
 
 <table>
   <tr>
@@ -182,3 +197,4 @@ The Regents of the University of California makes no claims regarding the safety
    </td>
   </tr>
 </table>
+

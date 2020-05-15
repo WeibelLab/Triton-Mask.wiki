@@ -11,7 +11,7 @@
 
 <li>Halyard or Medline Sterilization Wrap
 
-<li>22 gauge Aluminum Sheet Metal
+<li>[22 gauge Aluminum Sheet Metal](https://www.mcmaster.com/2471T94)
 
 <li><a href="https://www.amazon.com/Adhesive-Transfer-Double-Sided-Weupe/dp/B07BK8PHZK/ref=sr_1_6?dchild=1&keywords=double+sided+adhesive+sheet&qid=1586755706&sr=8-6">3M Double Sided Adhesive</a>
 

@@ -4,7 +4,9 @@ The particle count is performed using a continuous-flow Condensation Nucleus Cou
 
 Combining this with a flowrate allows for the calculation of the number of particles per volume. The PortaCount machine is sensitive to particle diameters of 0.02 microns, but cannot distinguish between shapes and structures.
 
-## Filtration Test
+## Summaries
+
+#### Filtration Test
 
 [link to data](/WeibelLab/Triton-Mask/wiki/Filtration-Testing)<br>
 | Material                    | Percentage of particles filtered from the air |
@@ -14,12 +16,12 @@ Combining this with a flowrate allows for the calculation of the number of parti
 | Halyard Surgical Wrap       | 99.98%                                        |
 
 
-## Face Fit test
+#### Face Fit test
 
 [link to data](/WeibelLab/Triton-Mask/wiki/Fit-Testing)<br>
 In a small sample size, the Triton Mask fit individuals better than some N95 masks
 
-## Comparing DIY masks to N95 and Surgical Mask
+#### Comparing DIY masks to N95 and Surgical Mask
 
 [link to data](/WeibelLab/Triton-Mask/wiki/Comparing-to-N95-and-Surgical-Masks)<br>
 Brief testing indicated that some of our DIY masks were performing better or close to N95 masks.
